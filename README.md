@@ -85,6 +85,10 @@ Capturas de Swagger: [endpoints](docs/swagger/1-endpoints.png), [productos](docs
 | ![Producto](docs/compra/2-producto.png) | ![Carrito](docs/compra/3-carrito.png) |
 | **Inicio de sesión** | **Checkout** |
 | ![Inicio de sesión](docs/compra/4-inicio-de-sesion.png) | ![Checkout](docs/compra/5-checkout.png) |
+| **Confirmación (Stripe simulado)** | **Historial (Stripe simulado)** |
+| ![Confirmación](docs/compra/6-confirmacion-stripe-simulado.png) | ![Historial](docs/compra/7-historial-stripe-simulado.png) |
+
+El pago se probó con respuestas simuladas de Stripe, no con una cuenta real. Para pagar en la página de Stripe hace falta una clave de prueba en el `.env` de la API.
 
 ## Lighthouse
 
